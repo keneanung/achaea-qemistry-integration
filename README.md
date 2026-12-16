@@ -2,7 +2,7 @@
 
 Shared QeMistry and Achaea server queue operations, with batching and owner-scoped cancellation.
 
-Requires the existing QeMistry Queue Manager, which supplies `QeM.Queue`.
+Requires the [QeMistry Queue Manager by Oneymus](https://packages.mudlet.org/packages/qemistry-queue-manager), which supplies `QeM.Queue`.
 The package includes the server's add and run confirmation triggers. The adapter
 registers prepend and clear confirmation triggers in Lua.
 
