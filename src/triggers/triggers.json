@@ -1,0 +1,22 @@
+[
+  {
+    "name": "add_confirmation",
+    "isActive": "yes",
+    "patterns": [
+      {
+        "pattern": "^\\[System\\]: Added (.+) to your (\\w+) queue\\.$",
+        "type": "regex"
+      }
+    ]
+  },
+  {
+    "name": "run_confirmation",
+    "isActive": "yes",
+    "patterns": [
+      {
+        "pattern": "^\\[System\\]: Running queued (\\w+) command: (.+)$",
+        "type": "regex"
+      }
+    ]
+  }
+]

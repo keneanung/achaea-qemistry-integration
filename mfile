@@ -1,0 +1,8 @@
+{
+  "package": "achaea-qemistry-integration",
+  "title": "Achaea QeMistry Integration",
+  "description": "Shared QeMistry and Achaea server queue operations, with batching and owner-scoped cancellation.",
+  "version": "0.1.0",
+  "author": "keneanung",
+  "outputFile": true
+}
